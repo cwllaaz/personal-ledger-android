@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+.idea/
+/local.properties
+/build/
+/app/build/
+/.externalNativeBuild/
+/.cxx/
+local.properties
+
+# Temporary/report/submission artifacts
+/.delivery_work/
+/.docx_review/
+/最终交付/
+*.apk
+
+# Course requirement documents, not needed for public source repository
+/任务部分要求.txt
+/《移动应用开发技术》考核题目与要求(1).docx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

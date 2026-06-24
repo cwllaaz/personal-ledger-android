@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">轻记账</string>
+    <string name="total_format">总支出：%1$s</string>
+</resources>
